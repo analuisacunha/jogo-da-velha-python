@@ -42,7 +42,7 @@ jogo-da-velha-python/
 Requer apenas Python 3 instalado (sem dependências externas).
 
 ```bash
-git clone https://github.com/Ana-3105-Pessoal/jogo-da-velha-python.git
+git clone https://github.com/analuisacunha/jogo-da-velha-python.git
 cd jogo-da-velha-python
 python Jogo_Da_Velha.py
 ```
